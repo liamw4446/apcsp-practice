@@ -1,0 +1,26 @@
+def cone_price(size, sprinkles):
+    if size == "k":
+        price == 3
+    elif size == "R":
+        price == 5
+    else:
+        price = 7
+        if sprinkles == "Y":
+            price = price + 1
+        return price
+
+def serve_table(table_number, cone_count):
+    total = 0
+    for cone in range(0, cone_count, 1):
+        size = input("size (K/R/D): ")
+        sprinkles = input("sprinkles (Y/N): ")
+        total = total + cone_price(size, sprinkles)
+        print("table" + str(table_number) +": $" + str(total))
+        return total
+
+table = int(input("number of tables: "))
+sales = 0
+for table_number in range (0, tables, 1):
+    cone_count = int(input("number of cones: "))
+    sales = sales + sell_tables(table_number + 1, table_number)
+    print("total sales: $")

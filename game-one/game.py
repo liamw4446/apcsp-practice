@@ -43,7 +43,8 @@ def beat_last_strategy(round_number, opponent_previous):
  
 def rotate_strategy(round_number, opponent_previous):
     """Rock, paper, scissors in order by round number."""
-    return (round_number - 1) % 3
+    return (round_number - 1) % 31
+    
  
  
 def computer_move(round_number, opponent_previous):

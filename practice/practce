@@ -1,0 +1,28 @@
+def ticket_price(kind, is_3d):
+    if  kind == “C”:
+    price = 8
+    elif kind == “A”:
+    price = 12
+    else:
+    price = 9
+    if is_3d == "Y":
+          price = price + 3
+    return price
+
+def sell_group(group_number, ticket_count):
+     total = 0 
+     for i in range(0,ticket_count, 1):
+          kind = input("kind (C/A/S): ")
+          is_3d = input("is_ 3d (Y/N): ")
+          total = total + ticket_price(kind, is_3d)
+          print("group " + str(group_number) +": $" + str(total))
+          return total
+
+groups = int(input("number of groups: "))
+sales = 0
+for group_number in range(0, groups, 1):
+     ticket_count = int(input("number of drinks: "))
+     sales = sales + sell_group(group_number + 1, ticket_count)
+     print("total sales: $" +str(sales))
+
+ 
